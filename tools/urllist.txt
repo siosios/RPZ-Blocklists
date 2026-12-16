@@ -4,7 +4,7 @@ ads,https://raw.githubusercontent.com/easylist/easylist/master/easylist/easylist
 ads,https://raw.githubusercontent.com/FadeMind/hosts.extras/master/UncheckyAds/hosts
 ads,https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/anti.piracy.txt
 ads,https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/blocklist-referral-native.txt
-ads,https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/doh.txt
+ads,https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/adblock/doh.txt
 ads,https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/doh-vpn-proxy-bypass.txt
 ads,https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.samsung.txt
 ads,https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/popupads.txt
@@ -25,9 +25,9 @@ malware,https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternat
 malware,https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Risk/hosts
 malware,https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts
 malware,https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/doh.txt
-malware,https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/native.amazon.txt
-malware,https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/native.apple.txt
-malware,https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/native.huawei.txt
+malware,https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/rpz/native.amazon.txt
+malware,https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/rpz/native.apple.txt
+malware,https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/rpz/native.huawei.txt
 malware,https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt
 malware,https://raw.githubusercontent.com/Spam404/lists/master/main-blacklist.txt
 malware,https://raw.githubusercontent.com/StevenBlack/hosts/master/data/KADhosts/hosts
@@ -51,7 +51,6 @@ misc,https://small.oisd.nl
 
 phishing,https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
 phishing,https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt
-phishing,https://urlhaus.abuse.ch/downloads/hostfile/
 
 social,https://raw.githubusercontent.com/anudeepND/blacklist/master/facebook.txt
 social,https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.tiktok.extended.txt
