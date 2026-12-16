@@ -48,6 +48,7 @@ misc,https://raw.githubusercontent.com/hagezi/dns-blocklists/main/rpz/ultimate.m
 misc,https://raw.githubusercontent.com/hagezi/dns-blocklists/main/rpz/ultimate.txt
 misc,https://raw.githubusercontent.com/StevenBlack/hosts/master/data/yoyo.org/hosts
 misc,https://small.oisd.nl
+misc,https://api.tweetfeed.live/v1/blocklist/rpz.txt 
 
 phishing,https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt
 phishing,https://raw.githubusercontent.com/mitchellkrogza/Phishing.Database/master/phishing-domains-ACTIVE.txt
